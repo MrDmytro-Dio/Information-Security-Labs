@@ -1,0 +1,16 @@
+<Solution>
+  <Project Path="Lab1_1_PseudoRandom/Lab1_1_PseudoRandom.csproj" />
+  <Project Path="Lab1_2_SecureRandom/Lab1_2_SecureRandom.csproj" />
+  <Project Path="Lab2_1_HashAlgorithms/Lab2_1_HashAlgorithms.csproj" />
+  <Project Path="Lab2_2_CrackMd5Password/Lab2_2_CrackMd5Password.csproj" />
+  <Project Path="Lab2_3_HmacAuth/Lab2_3_HmacAuth.csproj" />
+  <Project Path="Lab3_1_SaltedHash/Lab3_1_SaltedHash.csproj" Id="85cf7d17-201d-4138-80e6-539a0ac23906" />
+  <Project Path="Lab3_2_PBKDF2/Lab3_2_PBKDF2.csproj" Id="e7dfe879-0627-4765-afc4-5ea973d6567e" />
+  <Project Path="Lab4_1_Encrypt/Lab4_1_Encrypt.csproj" Id="b6e67c37-5f24-43eb-858d-e71279dc0422" />
+  <Project Path="Lab4_2_Decrypt/Lab4_2_Decrypt.csproj" Id="9d1bdffb-1b06-4071-9862-04c6b172f1ab" />
+  <Project Path="Lab5_1_Symmetric/Lab5_1_Symmetric.csproj" Id="8db4653d-1be1-4262-9326-5044515fb64d" />
+  <Project Path="Lab6_1_RsaMemory/Lab6_1_RsaMemory.csproj" Id="07271953-7c60-4795-9737-5dae5617a241" />
+  <Project Path="Lab6_2_RsaContainer/Lab6_2_RsaContainer.csproj" Id="b3cdc469-8a62-4175-b8ff-aebe41b951c0" />
+  <Project Path="Lab7_DigitalSignature/Lab7_DigitalSignature.csproj" Id="457c5271-b093-433c-b28c-ffa31450a2f2" />
+  <Project Path="Lab8_AuthAndRoles/Lab8_AuthAndRoles.csproj" Id="3abbe606-4415-42d8-9c76-e6fd6dfb57f3" />
+</Solution>
